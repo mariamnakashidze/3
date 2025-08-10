@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style/reset.css" />
+    <link rel="stylesheet" href="./style/style.css" />
+    <title>დავალება 3</title>
+  </head>
+  <body>
+    <header>
+      <img src="./imiges/149418694_1371911026498334_3982599470388607159_n 1 (1).svg" alt="GeoLab" />
+      <!--  დამატებულია: Burger ღილაკი -->
+      <button class="burger" aria-label="Menu">&#9776;</button>
+      <nav>
+        <a href="#">HOME</a>
+        <a href="#">ABOUT US</a>
+        <a href="#">OUR SERVICES</a>
+        <a href="#">TOUR PACKAGE</a>
+      </nav>
+    </header>
+    <main>
+      <section class="hero-section">
+        <h1>Discover Greece</h1>
+        <p>TRAVEL WITH UNIQUE EXPERIENCE</p>
+      </section>
+      <section class="main-content">
+        <div class="text">
+          <p>DISCOVER</p>
+          <h2>Our Hot Services</h2>
+          <p>
+            We hope you can visit and ths beautiful places with your friend and
+            favorite So you can share your feedback to us
+          </p>
+        </div>
+        <div class="cards">
+          <div class="card">
+            <img src="./imiges/Rectangle 2.jpg" alt="" />
+            <h3>FLIGHT BOOKING</h3>
+            <p>
+              We hope you can visit and enjoy it ths beautiful places with your
+              friend and favorite people
+            </p>
+          </div>
+          <div class="card">
+            <img src="./imiges/Rectangle 3.jpg" alt="" />
+            <h3>HOTEL & RESORT BOOKING</h3>
+            <p>
+              We hope you can visit and enjoy it ths beautiful places with your
+              friend and favorite people
+            </p>
+          </div>
+          <div class="card">
+            <img src="./imiges/Rectangle 4.jpg" alt="" />
+            <h3>FAMILY TRIP PLANNER</h3>
+            <p>
+              We hope you can visit and enjoy it ths beautiful places with your
+              friend and favorite people
+            </p>
+          </div>
+          <div class="card">
+            <img src="./imiges/Rectangle 5.jpg" alt="" />
+            <h3>CRUISE TOUR</h3>
+            <p>
+              We hope you can visit and enjoy it ths beautiful places with your
+              friend and favorite people
+            </p>
+          </div>
+          <div class="card">
+            <img src="./imiges/Rectangle 6.jpg" alt="" />
+            <h3>FIRE CAMP</h3>
+            <p>
+              We hope you can visit and enjoy it ths beautiful places with your
+              friend and favorite people
+            </p>
+          </div>
+          <div class="card">
+            <img src="./imiges/Rectangle 7.jpg" alt="" />
+            <h3>CORPORATE HOLYDAYS</h3>
+            <p>
+              We hope you can visit and enjoy it ths beautiful places with your 
+              friend and favorite people
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+     <!--  დამატებულია: Burger script -->
+    <script>
+      const burger = document.querySelector('.burger');
+      const nav = document.querySelector('nav');
+      burger.addEventListener('click', () => {
+        nav.classList.toggle('active');
+      });
+    </script>
+  </body>
+</html>
